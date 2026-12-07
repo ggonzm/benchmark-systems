@@ -1,0 +1,15 @@
+/* Homepage layout and model animation. */
+.home-intro {
+  font-size: 1.65rem;
+  font-weight: 600;
+  letter-spacing: -.025em;
+  line-height: 1.3;
+  color: var(--color-foreground-primary);
+  margin: 0 0 1.2rem;
+}
+.home-cards { margin-top: 1.6rem; margin-bottom: 2rem; }
+.home-cards .sd-card { border-radius: .35rem; box-shadow: none !important; }
+.home-cards .sd-card-title { font-size: 1rem; }
+.home-cards .sd-card-text { font-size: .9rem; }
+.scene-preview img { border-radius: .3rem; background: white; }
+

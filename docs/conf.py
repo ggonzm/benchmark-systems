@@ -22,6 +22,7 @@ extensions = [
     "sphinx.ext.napoleon",
     "sphinx.ext.mathjax",
     "sphinx.ext.doctest",
+    "sphinx_design",
 ]
 myst_enable_extensions = ["dollarmath", "colon_fence"]
 myst_heading_anchors = 3
@@ -45,15 +46,22 @@ napoleon_custom_sections = [
 ]
 autosummary_generate = True
 
-html_theme = "pydata_sphinx_theme"
+html_theme = "furo"
 html_title = project
 html_static_path = ["_static"]
 html_theme_options = {
-    "navigation_depth": 3,
-    "header_links_before_dropdown": 4,
-    "show_prev_next": False,
-    "github_url": "https://github.com/ggonzm/benchmark-systems",
+    "light_css_variables": {
+        "color-brand-primary": "#946915",
+        "color-brand-content": "#946915",
+    },
+    "dark_css_variables": {
+        "color-brand-primary": "#e6c45e",
+        "color-brand-content": "#e6c45e",
+    },
+    "navigation_with_keys": True,
+    "top_of_page_buttons": [],
 }
+html_css_files = ["custom.css"]
 html_baseurl = os.environ.get("READTHEDOCS_CANONICAL_URL", "")
 html_show_sourcelink = False
 

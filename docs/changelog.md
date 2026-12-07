@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.2
+
+- Refresh the documentation with the Furo theme, grouped navigation and a
+  homepage with quick links and an animated simulation example.
+
 ## 1.2.1
 
 - Add the recommended research article citation to the README and CITATION.cff.

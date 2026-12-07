@@ -5,7 +5,7 @@
 groups = ["default", "all", "anim", "dev", "docs", "sym"]
 strategy = ["inherit_metadata"]
 lock_version = "4.5.0"
-content_hash = "sha256:8ae6c75518b554b9a815b6f96b91a9d9012fd2881355681e9e14f294de488a5e"
+content_hash = "sha256:ad2d915f00f0ced0fba5e308a8dbd68e8bc32976e7d6d1e350caead4b7378a46"
 
 [[metadata.targets]]
 requires_python = ">=3.13"
@@ -368,6 +368,24 @@ files = [
     {file = "fonttools-4.64.0-cp315-cp315t-win_amd64.whl", hash = "sha256:89356c0793b474af7e49ec90d39fb2363e2341516a90460e38231df5ebe8acd5"},
     {file = "fonttools-4.64.0-py3-none-any.whl", hash = "sha256:4a05783ff54ce4c7a28f18e5772efdf63c219374bd9ffc55452182e1cef8be60"},
     {file = "fonttools-4.64.0.tar.gz", hash = "sha256:ecb2e59a7bc692fee64dda6010deb66222335693b30046f15cccf81233aa715f"},
+]
+
+[[package]]
+name = "furo"
+version = "2025.12.19"
+requires_python = ">=3.8"
+summary = "A clean customisable Sphinx documentation theme."
+groups = ["docs"]
+dependencies = [
+    "accessible-pygments>=0.0.5",
+    "beautifulsoup4",
+    "pygments>=2.7",
+    "sphinx-basic-ng>=1.0.0.beta2",
+    "sphinx<10.0,>=7.0",
+]
+files = [
+    {file = "furo-2025.12.19-py3-none-any.whl", hash = "sha256:bb0ead5309f9500130665a26bee87693c41ce4dbdff864dbfb6b0dae4673d24f"},
+    {file = "furo-2025.12.19.tar.gz", hash = "sha256:188d1f942037d8b37cd3985b955839fea62baa1730087dc29d157677c857e2a7"},
 ]
 
 [[package]]
@@ -869,27 +887,6 @@ files = [
 ]
 
 [[package]]
-name = "pydata-sphinx-theme"
-version = "0.23.0"
-requires_python = ">=3.11"
-summary = "Bootstrap-based Sphinx theme from the PyData community"
-groups = ["docs"]
-dependencies = [
-    "Babel",
-    "accessible-pygments",
-    "beautifulsoup4",
-    "docutils!=0.17.0",
-    "jinja2",
-    "pygments>=2.7",
-    "requests",
-    "sphinx<10,>=8.2",
-]
-files = [
-    {file = "pydata_sphinx_theme-0.23.0-py3-none-any.whl", hash = "sha256:7bf56f1eda7b03c62719dd0dd3b50035c8bfb72caf4faefa5ac46400a82e408f"},
-    {file = "pydata_sphinx_theme-0.23.0.tar.gz", hash = "sha256:f9e647e0bb3f1d8eaa6d866248812711211313627cc4ae76b5f88a17a4be38ce"},
-]
-
-[[package]]
 name = "pygments"
 version = "2.21.0"
 requires_python = ">=3.9"
@@ -1150,6 +1147,34 @@ dependencies = [
 files = [
     {file = "sphinx-9.2.0-py3-none-any.whl", hash = "sha256:4c3ec13b612712c0d3ce4cbdd9e3eb91e68577e07a8e31f32f21cf178453578c"},
     {file = "sphinx-9.2.0.tar.gz", hash = "sha256:90470459f3cab15d9dfed146c71cf77694b0445df17b2e0e69059cb9f7fc9ee4"},
+]
+
+[[package]]
+name = "sphinx-basic-ng"
+version = "1.0.0b2"
+requires_python = ">=3.7"
+summary = "A modern skeleton for Sphinx themes."
+groups = ["docs"]
+dependencies = [
+    "sphinx>=4.0",
+]
+files = [
+    {file = "sphinx_basic_ng-1.0.0b2-py3-none-any.whl", hash = "sha256:eb09aedbabfb650607e9b4b68c9d240b90b1e1be221d6ad71d61c52e29f7932b"},
+    {file = "sphinx_basic_ng-1.0.0b2.tar.gz", hash = "sha256:9ec55a47c90c8c002b5960c57492ec3021f5193cb26cebc2dc4ea226848651c9"},
+]
+
+[[package]]
+name = "sphinx-design"
+version = "0.8.0"
+requires_python = ">=3.11"
+summary = "A sphinx extension for designing beautiful, view size responsive web components."
+groups = ["docs"]
+dependencies = [
+    "sphinx<10,>=7.2",
+]
+files = [
+    {file = "sphinx_design-0.8.0-py3-none-any.whl", hash = "sha256:861fecb064c3da5ff48031a237692ccb7c2e671f8c4aa84d4b9eef3cb8fd9c91"},
+    {file = "sphinx_design-0.8.0.tar.gz", hash = "sha256:57fa4d96378525122947ab6109c6e490190e3119dc10f3e3adf6b71444bf3bb4"},
 ]
 
 [[package]]
